@@ -1,0 +1,3 @@
+export TOKEN=<token_string>
+curl -H "Authorization: Bearer $TOKEN" -X POST https://api-gt01-sandbox.fastaccounting.jp/fa/v1.5/convert_to_jpg -F "file=@sample.pdf"
+curl -H "Authorization: Bearer $TOKEN" -X POST https://api-gt01-sandbox.fastaccounting.jp/fa/v1.5/receipt -F "file=@image.jpg"
